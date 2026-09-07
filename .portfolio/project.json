@@ -1,0 +1,28 @@
+{
+	"$schema": "https://vkrishna04.me/schemas/project-manifest.schema.json",
+	"manifestVersion": 2,
+	"tagline": "Self-hosted ping counter on FastAPI and PostgreSQL.",
+	"summary": "A fully self-hosted API service that tracks how many times your projects are used, powered by FastAPI and PostgreSQL. Simple HTTP pings increment counters, an interactive dashboard shows live stats, and it deploys one-click to Render.",
+	"status": "complete",
+	"icon": "SiFastapi",
+	"readme": true,
+	"technologies": [
+		"Python",
+		"FastAPI",
+		"PostgreSQL"
+	],
+	"tags": [
+		"analytics",
+		"self-hosted",
+		"fastapi",
+		"api"
+	],
+	"highlights": [
+		"Tracks usage with plain HTTP pings and full CRUD over projects.",
+		"Interactive dashboard with real-time stats, plus a Postman collection for quick testing.",
+		"One-click deploy to Render with auto-configured API URLs."
+	],
+	"links": {
+		"repo": "https://github.com/Life-Experimentalist/CounterAPI"
+	}
+}
