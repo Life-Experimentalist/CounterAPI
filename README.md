@@ -160,3 +160,7 @@ Want to run locally or contribute?
 - PRs and suggestions are welcome!
 
 ---
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me).
